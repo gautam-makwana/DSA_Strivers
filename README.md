@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0074-search-a-2d-matrix) |
+| [0078-subsets](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0088-merge-sorted-array) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -242,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0287-find-the-duplicate-number) |
@@ -470,4 +472,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0124-binary-tree-maximum-path-sum) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
