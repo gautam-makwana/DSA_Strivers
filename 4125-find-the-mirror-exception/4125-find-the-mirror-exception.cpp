@@ -11,19 +11,14 @@ public:
         return ans;
     }
     int findMirrorException(vector<int>& nums) {
-        if(nums.size() == 1){
-            int rev = getR(nums[0]);
-            if(nums[0] == rev) return -1;
-            else return nums[0];
-        }
+        unordered_set<int> us(nums.begin(), nums.end());
 
         for(int i = 0; i < nums.size(); i++){
             int rev = getR(nums[i]);
-            bool flag = false;
-            for(int j = 0; j < nums.size(); j++){
-                if(rev == nums[j]) flag = true;
+            
+            if(us.find(rev) == us.end()){
+                return nums[i];
             }
-            if(!flag) return nums[i];
         }
         return -1;
     }
