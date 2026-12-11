@@ -294,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0389-find-the-difference) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/gautam-makwana/DSA_Strivers/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/gautam-makwana/DSA_Strivers/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3110-score-of-a-string](https://github.com/gautam-makwana/DSA_Strivers/tree/master/3110-score-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/gautam-makwana/DSA_Strivers/tree/master/3884-first-matching-character-from-both-ends) |
@@ -396,6 +397,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0735-asteroid-collision](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0739-daily-temperatures) |
 | [0946-validate-stack-sequences](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0946-validate-stack-sequences) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/gautam-makwana/DSA_Strivers/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Tree
 |  |
 | ------- |
@@ -488,6 +490,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0032-longest-valid-parentheses) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/gautam-makwana/DSA_Strivers/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Design
 |  |
 | ------- |
