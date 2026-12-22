@@ -104,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/gautam-makwana/DSA_Strivers/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [2295-replace-elements-in-an-array](https://github.com/gautam-makwana/DSA_Strivers/tree/master/2295-replace-elements-in-an-array) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/gautam-makwana/DSA_Strivers/tree/master/3005-count-elements-with-maximum-frequency) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gautam-makwana/DSA_Strivers/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2567-minimum-score-by-changing-two-elements](https://github.com/gautam-makwana/DSA_Strivers/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2583-kth-largest-sum-in-a-binary-tree](https://github.com/gautam-makwana/DSA_Strivers/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/gautam-makwana/DSA_Strivers/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gautam-makwana/DSA_Strivers/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/gautam-makwana/DSA_Strivers/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Counting
 |  |
@@ -147,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0387-first-unique-character-in-a-string) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/gautam-makwana/DSA_Strivers/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/gautam-makwana/DSA_Strivers/tree/master/3005-count-elements-with-maximum-frequency) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gautam-makwana/DSA_Strivers/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -317,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/gautam-makwana/DSA_Strivers/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/gautam-makwana/DSA_Strivers/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3110-score-of-a-string](https://github.com/gautam-makwana/DSA_Strivers/tree/master/3110-score-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gautam-makwana/DSA_Strivers/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/gautam-makwana/DSA_Strivers/tree/master/3884-first-matching-character-from-both-ends) |
 ## Trie
 |  |
@@ -478,6 +482,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0410-split-array-largest-sum) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/gautam-makwana/DSA_Strivers/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/gautam-makwana/DSA_Strivers/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gautam-makwana/DSA_Strivers/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/gautam-makwana/DSA_Strivers/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/gautam-makwana/DSA_Strivers/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Binary Search Tree
