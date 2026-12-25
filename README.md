@@ -169,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0096-unique-binary-search-trees](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0096-unique-binary-search-trees) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0131-palindrome-partitioning](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0152-maximum-product-subarray) |
 | [0410-split-array-largest-sum](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0410-split-array-largest-sum) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/gautam-makwana/DSA_Strivers/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -314,6 +315,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0032-longest-valid-parentheses) |
 | [0038-count-and-say](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0038-count-and-say) |
 | [0058-length-of-last-word](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0058-length-of-last-word) |
+| [0131-palindrome-partitioning](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0131-palindrome-partitioning) |
 | [0242-valid-anagram](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0242-valid-anagram) |
 | [0345-reverse-vowels-of-a-string](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0345-reverse-vowels-of-a-string) |
 | [0383-ransom-note](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0383-ransom-note) |
@@ -548,6 +550,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0090-subsets-ii) |
+| [0131-palindrome-partitioning](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0131-palindrome-partitioning) |
 ## Manacher
 |  |
 | ------- |
