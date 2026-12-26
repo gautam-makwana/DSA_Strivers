@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/gautam-makwana/DSA_Strivers/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/gautam-makwana/DSA_Strivers/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/gautam-makwana/DSA_Strivers/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/gautam-makwana/DSA_Strivers/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/gautam-makwana/DSA_Strivers/tree/master/2295-replace-elements-in-an-array) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/gautam-makwana/DSA_Strivers/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gautam-makwana/DSA_Strivers/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/gautam-makwana/DSA_Strivers/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -143,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/gautam-makwana/DSA_Strivers/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gautam-makwana/DSA_Strivers/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/gautam-makwana/DSA_Strivers/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/gautam-makwana/DSA_Strivers/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
@@ -206,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/gautam-makwana/DSA_Strivers/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/gautam-makwana/DSA_Strivers/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2295-replace-elements-in-an-array](https://github.com/gautam-makwana/DSA_Strivers/tree/master/2295-replace-elements-in-an-array) |
+| [3842-toggle-light-bulbs](https://github.com/gautam-makwana/DSA_Strivers/tree/master/3842-toggle-light-bulbs) |
 ## Matrix
 |  |
 | ------- |
