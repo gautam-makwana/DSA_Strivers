@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0035-search-insert-position) |
+| [0037-sudoku-solver](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0040-combination-sum-ii) |
 | [0042-trapping-rain-water](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0042-trapping-rain-water) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0037-sudoku-solver](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0037-sudoku-solver) |
 | [0073-set-matrix-zeroes](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0073-set-matrix-zeroes) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0128-longest-consecutive-sequence](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0128-longest-consecutive-sequence) |
@@ -214,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0037-sudoku-solver) |
 | [0054-spiral-matrix](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0074-search-a-2d-matrix) |
@@ -553,6 +556,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0022-generate-parentheses) |
+| [0037-sudoku-solver](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0078-subsets) |
@@ -562,4 +566,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0005-longest-palindromic-substring) |
+## Algorithm X
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0037-sudoku-solver) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/gautam-makwana/DSA_Strivers/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
